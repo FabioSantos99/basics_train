@@ -1,6 +1,9 @@
 🇺🇸 [English](#english) · 🇧🇷 [Português](#português)
 
 
-## MOVIE LIST PROJECT
+## English
 
+tecnologies: React, Vite, CSS
+
+## Português
 
