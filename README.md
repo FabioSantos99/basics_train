@@ -122,7 +122,8 @@ Remover
 
 ```
 
- Filtros de assistidos, para assistir e favoritos
+ Filtros de assistidos, para assistir e favoritos/
+ Filters by watched, to watch and favorites.
 ```jsx
 const total = movieList.length;
     const watchedCount = movieList.filter(movie => movie.watched).length;
